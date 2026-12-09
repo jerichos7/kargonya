@@ -69,7 +69,7 @@ hr{border:0;border-top:1px solid var(--line);margin:48px 0 8px}
 <ul>
   <li>Ad, soyad, e-posta, telefon, adres, doğum tarihi, fotoğraf, rehber, hassas konum (GPS). Oyun cihazın hiçbir iznini (konum, kamera, mikrofon, rehber) istemez.</li>
   <li>Reklam kimliği, izin vermedikçe (iOS'ta IDFA; 3a. bölüm). Android sürümünde reklam ve reklam kimliği yoktur. Biz kendimiz seni başka uygulama ya da sitelerde izlemeyiz.</li>
-  <li>Analiz ya da davranış takibi. Unity Analytics, Unity çökme raporlama (Cloud Diagnostics) ve performans raporlama kapalıdır; Unity'nin lig hizmetinin kendi teknik ölçümleri için 3. bölüme bak.</li>
+  <li>Analiz ya da davranış takibi. Unity Analytics kapalıdır. Yalnız şu teknik veriler Unity'ye gider: oyun çökerse Unity motorunun çökme raporu (Engine Diagnostics; kimliğinle ilişkilendirilmez) ve satın alma kütüphanesinin (Unity IAP) satın alma olaylarını da içeren kendi hizmet ölçümleri. Lig hizmetinin teknik ölçümleri için 3. bölüme bak.</li>
   <li>Ödeme bilgisi. Uygulama içi satın alımlar (oyun parası paketleri, Reklamsız) tamamen Apple'ın App Store'u üzerinden yapılır; ödemeyi Apple alır. Kart ya da ödeme bilgin bize hiç gelmez, saklamayız. Oyun yalnızca hangi ürünün alındığını ve işlem numarasını cihazında tutar (aynı satın alma iki kez verilmesin, Reklamsız geri yüklenebilsin diye).</li>
 </ul>
 
@@ -161,7 +161,7 @@ Ayrıntılar: <a href="veri-silme.html">Veri silme sayfası</a>.
 <ul>
   <li>Name, e-mail, phone, address, birth date, photos, contacts, precise location (GPS). The Game asks for no device permission (location, camera, microphone, contacts).</li>
   <li>The advertising ID, unless you allow it (IDFA on iOS; section 3a). The Android version has no ads and reads no advertising ID. We ourselves do not track you across other apps or websites.</li>
-  <li>Analytics or behavioural tracking. Unity Analytics, Unity crash reporting (Cloud Diagnostics) and performance reporting are disabled; for the league service's own technical metrics see section 3.</li>
+  <li>Analytics or behavioural tracking. Unity Analytics is disabled. Only this technical data goes to Unity: an engine crash report if the Game crashes (Engine Diagnostics; not linked to you) and the purchasing library's (Unity IAP) own service metrics, including purchase events. For the league service's technical metrics see section 3.</li>
   <li>Payment data. In-app purchases (in-game money packs, Ad-free) are made entirely through Apple's App Store; Apple takes the payment. Your card or payment details never reach us and we do not keep them. The Game only stores, on your device, which product was bought and its transaction ID (so a purchase is never granted twice and Ad-free can be restored).</li>
 </ul>
 
